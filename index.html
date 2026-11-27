@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevSpace | Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="#home" class="logo">Dev<span>Space.</span></a>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#tasks">Task Manager</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn">☰</button>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="badge">✦ Computer Science Student</span>
+        <h1>Hi, I'm a <span>Developer</span><br>Building Digital Experiences.</h1>
+        <p>
+            I create responsive websites, interactive applications and
+            user-friendly digital experiences using modern web technologies.
+        </p>
+        <div class="hero-buttons">
+            <a href="#projects" class="btn primary">Explore Projects ↗</a>
+            <a href="#contact" class="btn secondary">Contact Me</a>
+        </div>
+        <div class="hero-stats">
+            <div><h3>3+</h3><p>Projects</p></div>
+            <div><h3>5+</h3><p>Technologies</p></div>
+            <div><h3>100%</h3><p>Learning Mindset</p></div>
+        </div>
+    </div>
+    <div class="hero-image">
+        <div class="profile-card">
+            <div class="avatar">👨‍💻</div>
+            <h3>Developer Mode</h3>
+            <p>Code • Create • Innovate</p>
+            <div class="code-box">
+                <span>const</span> developer = {<br>
+                &nbsp; passion: <b>"Coding"</b>,<br>
+                &nbsp; goal: <b>"Software Engineer"</b><br>
+                };
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+    <div class="section-heading">
+        <span class="badge">ABOUT ME</span>
+        <h2>Turning Ideas Into <span>Reality</span></h2>
+        <p>Passionate about technology, creativity and problem-solving.</p>
+    </div>
+    <div class="about-grid">
+        <div class="about-card">
+            <h3>Who Am I?</h3>
+            <p>
+                I am a Computer Science Engineering student passionate about
+                software development and web technologies. I enjoy learning
+                new skills, solving programming problems and creating
+                practical projects that solve real-world problems.
+            </p>
+            <p>
+                Currently improving my skills in Java, Data Structures,
+                HTML, CSS and JavaScript while working towards a career
+                as a Software Developer.
+            </p>
+        </div>
+        <div class="about-card">
+            <h3>My Skills</h3>
+            <div class="skills">
+                <span>HTML5</span><span>CSS3</span>
+                <span>JavaScript</span><span>Java</span>
+                <span>DSA</span><span>SQL</span>
+                <span>Git & GitHub</span><span>Responsive Design</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section" id="projects">
+    <div class="section-heading">
+        <span class="badge">MY WORK</span>
+        <h2>Featured <span>Projects</span></h2>
+        <p>Some projects that showcase my learning and creativity.</p>
+    </div>
+    <div class="project-grid">
+        <div class="project-card">
+            <div class="project-icon">🌐</div>
+            <h3>Personal Portfolio</h3>
+            <p>A responsive portfolio website to showcase skills, projects and contact information.</p>
+            <div class="skills"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </div>
+        <div class="project-card">
+            <div class="project-icon">✅</div>
+            <h3>Task Manager</h3>
+            <p>A productivity application to add, manage, complete and save tasks locally.</p>
+            <div class="skills"><span>JavaScript</span><span>LocalStorage</span></div>
+        </div>
+        <div class="project-card">
+            <div class="project-icon">🛍️</div>
+            <h3>Product Explorer</h3>
+            <p>A product listing application with search, category filtering and sorting.</p>
+            <div class="skills"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </div>
+    </div>
+</section>
+
+<!-- TO DO APP -->
+<section class="section" id="tasks">
+    <div class="section-heading">
+        <span class="badge">PRODUCTIVITY</span>
+        <h2>My <span>Task Manager</span></h2>
+        <p>Organize your daily goals and keep track of your progress.</p>
+    </div>
+
+    <div class="todo-container">
+        <div class="todo-top">
+            <div>
+                <h3>Today's Tasks</h3>
+                <p id="taskCount">0 tasks remaining</p>
+            </div>
+            <div class="task-progress">
+                <span id="progressText">0% completed</span>
+                <div class="progress-track"><div id="progressBar"></div></div>
+            </div>
+        </div>
+
+        <form id="taskForm" class="task-form">
+            <input type="text" id="taskInput" placeholder="What do you need to do?" required>
+            <button class="btn primary" type="submit">+ Add Task</button>
+        </form>
+
+        <div class="task-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="active">Active</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+
+        <ul id="taskList" class="task-list"></ul>
+        <div id="emptyTasks" class="empty-state">✨ No tasks here. Add a new task to get started!</div>
+    </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="section" id="products">
+    <div class="section-heading">
+        <span class="badge">SHOP DEMO</span>
+        <h2>Explore <span>Products</span></h2>
+        <p>Search, filter and sort products using interactive controls.</p>
+    </div>
+
+    <div class="product-controls">
+        <input type="text" id="searchProduct" placeholder="🔍 Search products...">
+        <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Accessories">Accessories</option>
+            <option value="Lifestyle">Lifestyle</option>
+        </select>
+        <select id="sortProducts">
+            <option value="default">Sort: Default</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+            <option value="rating">Rating: Highest</option>
+        </select>
+    </div>
+
+    <div class="price-filter">
+        <label for="priceRange">Maximum Price: ₹<span id="priceValue">50000</span></label>
+        <input type="range" id="priceRange" min="500" max="50000" step="500" value="50000">
+    </div>
+
+    <div id="productGrid" class="product-grid"></div>
+    <p id="noProducts" class="empty-state hidden">No products found. Try changing filters.</p>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+    <div class="section-heading">
+        <span class="badge">GET IN TOUCH</span>
+        <h2>Let's Work <span>Together</span></h2>
+        <p>Have an idea or opportunity? Feel free to reach out.</p>
+    </div>
+
+    <div class="contact-grid">
+        <div class="contact-info">
+            <h3>Contact Information</h3>
+            <p>I'm open to internships, collaboration and learning opportunities.</p>
+            <div class="contact-item">📧 <span>yourmail@example.com</span></div>
+            <div class="contact-item">💼 <span>LinkedIn Profile</span></div>
+            <div class="contact-item">💻 <span>GitHub Profile</span></div>
+        </div>
+        <form id="contactForm" class="contact-form">
+            <input type="text" id="contactName" placeholder="Your Name" required>
+            <input type="email" id="contactEmail" placeholder="Your Email" required>
+            <textarea id="contactMessage" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn primary">Send Message ↗</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 DevSpace. Built with HTML, CSS & JavaScript.</p>
+    <a href="#home">Back to top ↑</a>
+</footer>
+
+<div id="toast" class="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
